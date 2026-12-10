@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "prepare": "husky",
-    "fetch-steam": "node --env-file=.env scripts/fetch-steam.js",
+    "fetch-playing": "node --env-file=.env scripts/fetch-playing.js",
     "fetch-goodreads": "node scripts/fetch-goodreads.js",
     "verify-api": "node --env-file=.env scripts/verify-api.js"
   },
@@ -28,6 +28,7 @@
     "@vitejs/plugin-react": "^4.3.4",
     "husky": "^9.1.7",
     "lint-staged": "^16.2.7",
+    "psn-api": "^2.18.1",
     "sharp": "^0.35.5",
     "vite": "^6.4.6"
   }
