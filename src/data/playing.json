@@ -1,7 +1,9 @@
 {
-  "title": "Gothic 1 Remake",
-  "game_id": 1297900,
+  "title": "Grand Theft Auto VI",
+  "platform": "playstation",
+  "title_id": "PPSA01547_00",
+  "url": "https://store.playstation.com/en-us/concept/10000730",
+  "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
   "playing": false,
-  "playtime_2weeks": 384,
-  "playtime_forever": 384
+  "last_played": 1796905178
 }
