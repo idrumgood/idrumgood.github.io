@@ -38,8 +38,10 @@ jobs:
           STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
 
-      - name: Fetch Goodreads Data
-        run: node scripts/fetch-goodreads.js
+      # Disabled: Goodreads retired RSS feeds and blocks CI scraping (HTTP 202 WAF challenge).
+      # Update src/data/reading.json manually for now.
+      # - name: Fetch Goodreads Data
+      #   run: node scripts/fetch-goodreads.js
 
       - name: Build
         run: npm run build
